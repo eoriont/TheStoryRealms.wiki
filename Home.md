@@ -2,7 +2,7 @@
 
 This is the first wiki page of them all! (If there is any more)
 
-So, this game is VERY NEW! I am totally open to new suggestions for this game and more.
+So, this game is VERY NEW! I, oriont, am totally open to new suggestions for this game and more.
 This game is based off of a story that someone will create. (It could be me, it could be you)
 
 The idea is, this guy or girl reads a book and gets sucked into the book. Then he has to follow the story, as the main character and get through obstacles, and past enemies.
